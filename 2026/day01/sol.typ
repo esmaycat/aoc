@@ -7,7 +7,7 @@
 }
 #let sorted_ids = counts.keys().sorted(key: it => counts.at(it))
 #let most_common = sorted_ids.slice(-3)
-Part 1: #most_common.map(int).product()
+Part 1: #raw(str(most_common.map(int).product()))
 
 #let least_common = sorted_ids.slice(0, 3)
-Part 2: #least_common.map(int).product()
+Part 2: #raw(str(least_common.map(int).product()))
