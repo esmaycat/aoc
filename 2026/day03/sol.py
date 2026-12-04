@@ -7,7 +7,7 @@ grid = defaultdict(
     {(x, y): c for y, ln in enumerate(open(0)) for x, c in enumerate(ln)}
 )
 
-width, height = [*grid][-1] # rely on trailing newline :)
+width, height = [*grid][-1]
 
 p1 = p2 = 0
 
@@ -15,8 +15,8 @@ for (x, y), c in [*grid.items()]:
     if c != "#":
         continue
     
-    for dx in range(1, width - x):
-        for dy in range(height - y):
+    for dx in range(1, width - x + 1):
+        for dy in range(height - y + 1):
             if (
                 grid[x + dx, y + dy]
                 == grid[x - dy, y + dx]
